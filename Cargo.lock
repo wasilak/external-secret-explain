@@ -552,7 +552,7 @@ dependencies = [
  "hyper-util",
  "pin-project-lite",
  "rustls 0.21.12",
- "rustls 0.23.48",
+ "rustls 0.23.49",
  "rustls-native-certs",
  "rustls-pki-types",
  "tokio",
@@ -1263,7 +1263,7 @@ dependencies = [
  "opentelemetry-stdout",
  "opentelemetry_sdk",
  "reqwest",
- "rustls 0.23.48",
+ "rustls 0.23.49",
  "schemars",
  "serde",
  "serde_json",
@@ -1731,7 +1731,7 @@ dependencies = [
  "hyper 1.12.0",
  "hyper-util",
  "log",
- "rustls 0.23.48",
+ "rustls 0.23.49",
  "rustls-native-certs",
  "rustls-pki-types",
  "tokio",
@@ -2150,7 +2150,7 @@ dependencies = [
  "kube-core",
  "pem",
  "percent-encoding",
- "rustls 0.23.48",
+ "rustls 0.23.49",
  "rustls-platform-verifier",
  "secrecy",
  "serde",
@@ -2818,7 +2818,7 @@ dependencies = [
  "quinn-proto",
  "quinn-udp",
  "rustc-hash",
- "rustls 0.23.48",
+ "rustls 0.23.49",
  "socket2 0.6.3",
  "thiserror 2.0.17",
  "tokio",
@@ -2839,7 +2839,7 @@ dependencies = [
  "rand",
  "ring",
  "rustc-hash",
- "rustls 0.23.48",
+ "rustls 0.23.49",
  "rustls-pki-types",
  "slab",
  "thiserror 2.0.17",
@@ -3015,7 +3015,7 @@ dependencies = [
  "percent-encoding",
  "pin-project-lite",
  "quinn",
- "rustls 0.23.48",
+ "rustls 0.23.49",
  "rustls-pki-types",
  "rustls-platform-verifier",
  "serde",
@@ -3088,9 +3088,9 @@ dependencies = [
 
 [[package]]
 name = "rustls"
-version = "0.23.48"
+version = "0.23.49"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "86c8de8f13bac4bb046743409c751e2343621c0293a805c143ede57c5c95c3f8"
+checksum = "4f50569e424c72a5b49c9f321ca3ecde65f8eb362d4e4c97d651575eb6bec11f"
 dependencies = [
  "aws-lc-rs",
  "log",
@@ -3135,7 +3135,7 @@ dependencies = [
  "jni",
  "log",
  "once_cell",
- "rustls 0.23.48",
+ "rustls 0.23.49",
  "rustls-native-certs",
  "rustls-platform-verifier-android",
  "rustls-webpki 0.103.15",
@@ -3710,7 +3710,7 @@ version = "0.26.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "1729aa945f29d91ba541258c8df89027d5792d85a8841fb65e8bf0f4ede4ef61"
 dependencies = [
- "rustls 0.23.48",
+ "rustls 0.23.49",
  "tokio",
 ]
 
